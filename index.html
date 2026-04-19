@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gengo | Portfolio</title>
+    <meta name="description" content="gengoの自己紹介ポートフォリオサイトです。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-gradient"></div>
+    <header class="header">
+        <nav>
+            <div class="logo">gengo.</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#ai">AI & Me</a></li>
+                <li><a href="#goal">Goal</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero section hidden-element">
+            <div class="hero-content">
+                <div class="avatar-container">
+                    <img src="avatar.png" alt="gengo avatar" class="avatar">
+                </div>
+                <h1 class="title">Hello, I'm <span class="highlight">gengo</span></h1>
+                <p class="subtitle">Exploring new interests & creating value.</p>
+                <a href="#about" class="scroll-down-btn">
+                    <span>Discover More</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <section id="about" class="about section hidden-element">
+            <div class="container glass-card">
+                <div class="section-header">
+                    <h2>About Me</h2>
+                </div>
+                <div class="about-content">
+                    <div class="info-block">
+                        <h3>ハンドルネーム</h3>
+                        <p>gengo</p>
+                    </div>
+                    <div class="info-block">
+                        <h3>得意なこと</h3>
+                        <p>にわか趣味をつくること</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ai" class="ai section hidden-element">
+            <div class="container glass-card">
+                <div class="section-header">
+                    <h2>AI Philosophy</h2>
+                </div>
+                <div class="grid-content">
+                    <div class="card">
+                        <div class="card-icon">🧠</div>
+                        <h3>自分にとってAIとは</h3>
+                        <p>自分が成長する手助けをしてくれる、壁のない先生のような存在です。</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🤝</div>
+                        <h3>今後どう向き合いたいか</h3>
+                        <p>頼りすぎず、自分の個性が消えないような活用ができるように向き合いたいです。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="goal" class="goal section hidden-element">
+            <div class="container glass-card">
+                <div class="section-header">
+                    <h2>Challenge in this class</h2>
+                </div>
+                <div class="goal-content">
+                    <div class="icon-large">🚀</div>
+                    <p class="statement">自分の力で作成し、人から認められるようなアプリを作りたいです。</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 gengo. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
